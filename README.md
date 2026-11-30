@@ -34,7 +34,7 @@ KXM Multitool is a high-performance toolkit designed for power-users. Built enti
 ## 🚀 Installation
 
 ### Option 1: Pre-compiled Executable (Recommended)
-1. Go to the **[Releases](https://github.com/TWOJA_NAZWA/TWOJE_REPO/releases)** page.
+1. Go to the **[Releases](https://github.com/Ethicalkxm/discord-nuker/releases)** page.
 2. Download the latest `KXM-Multitool.exe`.
 3. Run the file. *(Note: Windows Defender may flag this as a false positive due to PyInstaller. Click "More info" -> "Run anyway".)*
 
