@@ -2,7 +2,7 @@
 
 ![Banner](banner.svg)
 
-# 💀 KXM DISCORD NUKER
+#  KXM DISCORD NUKER
 
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Version](https://img.shields.io/badge/version-4.0-red.svg)]()
