@@ -11,7 +11,7 @@
 
 **The most advanced, all-in-one Discord Nuker, Token Grabber, and Server Cloner.**
 
-[📥 Download Executable](https://github.com/TWOJA_NAZWA/TWOJE_REPO/releases) • [⚙️ Modules](#-features) • [🚀 Installation](#-installation)
+[📥 Download Executable](https://github.com/Ethicalkxm/discord-nuker/releases) • [⚙️ Modules](#-features) • [🚀 Installation](#-installation)
 
 </div>
 
