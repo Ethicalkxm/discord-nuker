@@ -20,7 +20,7 @@ if %errorlevel% neq 0 (
 )
 
 echo  [+] Installing required dependencies...
-pip install pystyle requests pyperclip websocket-client
+pip install pystyle requests pyperclip websocket-client pycryptodome pywin32 pyinstaller
 echo  [+] Installation complete!
 echo  [+] Launching Multitool...
 timeout /t 2 >nul
